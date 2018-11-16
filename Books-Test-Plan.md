@@ -1,21 +1,21 @@
-#Books and Bookcases Test Plan and Instructions
+# Books and Bookcases Test Plan and Instructions
 
-###Controls
+### Controls
 
 * Right-click to place an item and left click to destroy an item. Press W to move forward, A to move left, D to move right, S to move backward and Space Bar to jump. Use the number keys 0-9 to toggle through inventory.
 
-###Setup 
+### Setup 
 
 1.	First, you will have to setup Terasology, the easiest way to do this and access modules is to download the Omega zip, extract the file and use either the x86 or x64 launcher
 2.	Launch the game and select singleplayer, choose Core Gameplay from the drop down, click the advanced menu and in the middle menu scroll down (or up) until you find the Books and Bookcases module, left click on it. In the small window to the right click download if the module is not already downloaded (it should be with the omega zip) and then click activate if you haven’t. After that happens, click “Play”
 
-###Setup Books and Bookcases Module
+### Setup Books and Bookcases Module
 
-####Verify the game does not crash or hang at any of the following steps:
+#### Verify the game does not crash or hang at any of the following steps:
 1.	Create a new world with only Books and Bookcases and its dependencies active from the modules.
 2.	Verify the world is created and loads.
 
-###Bookcases Tests
+### Bookcases Tests
 
 ###Searching for Items
 <i>Pre Conditions</i>
@@ -29,7 +29,7 @@ To see the names of all spawnable items associated with the items you should fir
 
 You are presented with a list of all spawnable items associated with the module
 
-###Bookcase Blocks
+### Bookcase Blocks
 
 <i>Pre Conditions</i>
 
@@ -45,7 +45,7 @@ After typing the above command once you have 16 Bookcase blocks in your inventor
 
 [[images/image1.png]]
 
-###Stacking
+### Stacking
 
 <i> Pre condition </i>
 
@@ -63,7 +63,7 @@ You have a book case stacked on another
 
 [[images/image2.png]]
 
-###Damage 
+### Damage 
 Bookcase blocks can take damage like traditional blocks. If broken, 1 Bookcase block will drop a single mini-bookcase block which can be picked up by the player again
 
 <i> Pre conditions</i>
@@ -80,7 +80,7 @@ The block is destroyed, leaving behind a mini cube
 
 [[images/image3.png]]
 
-###Storing items in a bookcase block
+### Storing items in a bookcase block
 
 <i> Pre conditions</i>
 
